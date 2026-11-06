@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pizza Menu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🍕 Our Pizza Menu</h1>
+
+<input
+    type="text"
+    id="search"
+    class="search"
+    placeholder="Search your favourite pizza..."
+>
+
+<div class="filters">
+    <button class="active" onclick="filterPizza('All', this)">All</button>
+    <button onclick="filterPizza('Veg', this)">Veg</button>
+    <button onclick="filterPizza('Non-Veg', this)">Non-Veg</button>
+    <button onclick="filterPizza('Cheese', this)">Cheese</button>
+</div>
+
+<div class="pizza-container" id="pizzaContainer"></div>
+
+<!-- YOUR ORDERS -->
+<section class="orders" id="orders">
+    <h2>Your Orders</h2>
+
+    <div id="orderList"></div>
+
+    <div class="order-total">
+        <span>Total amount</span>
+        <span id="totalAmount">Rs. 0</span>
+    </div>
+
+    <div class="order-form">
+        <label for="customerName">Customer name</label>
+        <input type="text" id="customerName" placeholder="Enter your name">
+
+        <label for="customerAddress">Delivery address</label>
+        <div class="address-row">
+            <input type="text" id="customerAddress" placeholder="Enter your address">
+            <button type="button" class="loc-btn" id="locBtn">📍 Share current location</button>
+        </div>
+        <p class="loc-status" id="locStatus"></p>
+
+        <p class="form-error" id="formError"></p>
+        <p class="form-success" id="formSuccess"></p>
+
+        <button class="pay-btn" id="payBtn">Make payment</button>
+    </div>
+</section>
+
+<!-- E-SEWA POPUP -->
+<div class="modal" id="paymentModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+        <h3 id="modalTitle">Pay with eSewa</h3>
+        <p id="modalSummary"></p>
+        <img src="Esewa-qr.png" alt="eSewa QR code" id="esewaImg">
+        <p class="modal-note">Scan the QR with your eSewa app to complete the payment.</p>
+        <button class="paid-btn" id="paidBtn">I have paid, place my order</button>
+    </div>
+</div>
+
+<p class="admin-link"><a href="admin.html">Admin dashboard</a></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>

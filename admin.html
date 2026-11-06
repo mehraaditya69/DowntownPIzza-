@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pizza Admin Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+<header class="top">
+    <h1>🍕 Admin Dashboard</h1>
+    <a href="index.html">View menu</a>
+</header>
+
+<div class="stats">
+    <div class="stat">
+        <span id="statTotal">0</span>
+        <small>Total orders</small>
+    </div>
+    <div class="stat">
+        <span id="statPending">0</span>
+        <small>Pending</small>
+    </div>
+    <div class="stat">
+        <span id="statDelivered">0</span>
+        <small>Delivered</small>
+    </div>
+    <div class="stat">
+        <span id="statSales">Rs. 0</span>
+        <small>Delivered sales</small>
+    </div>
+</div>
+
+<div class="tabs">
+    <button class="active" data-filter="All">All</button>
+    <button data-filter="Pending">Pending</button>
+    <button data-filter="Delivered">Delivered</button>
+</div>
+
+<div id="orderCards"></div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
